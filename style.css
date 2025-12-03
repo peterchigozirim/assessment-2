@@ -1,0 +1,91 @@
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif; /* Typography */
+    background: #faf8f4;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background: #d94c2b;
+    color: #fff;
+    text-align: center;
+    padding: 25px 10px;
+    border-bottom: 5px solid #b33c22;
+}
+
+.header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 5px;
+}
+
+.details {
+    display: flex; 
+    justify-content: space-around;
+    padding: 15px 0;
+    background: #fff;
+    margin: 20px auto;
+    width: 90%;
+    border: 2px solid #eee;
+    border-radius: 8px;
+}
+
+.details div {
+    font-size: 1.1rem;
+}
+
+.image-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.image-box img {
+    border-radius: 12px;
+    border: 3px solid #f0d5c8;
+    transition: transform 0.3s ease; /* Creativity */
+}
+
+.image-box img:hover {
+    transform: scale(1.05);
+}
+
+.ingredients-instructions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;  /* CSS Grid */
+    gap: 25px;
+    padding: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.ingredients, .instructions {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #eee;
+    transition: box-shadow 0.3s ease;
+}
+
+.ingredients:hover, .instructions:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #c0392b;
+    margin-bottom: 10px;
+}
+
+.tips {
+    width: 90%;
+    margin: 20px auto;
+    background: #fdeee7;
+    padding: 15px;
+    border-left: 5px solid #d94c2b;
+    border-radius: 8px;
+}
+
+.tips p {
+    margin: 0;
+}
